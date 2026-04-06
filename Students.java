@@ -1,6 +1,12 @@
 public class Students {
-    String name;
-    int roll_no;
+
+    private String name;
+    private int roll_no;
+
+    Students(String n, int r) {
+        this.name = n;
+        this.roll_no = r;
+    }
 
     public void displayInfo() {
         System.out.println("Student Name is: " + name);
